@@ -1,0 +1,1 @@
+# gemini-docs-mcp-setup
